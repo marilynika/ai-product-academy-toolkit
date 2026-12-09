@@ -141,3 +141,9 @@ and remaining risks. Do not claim tests passed unless run.
 **You're still PMing.** Codex can help with implementation; you remain responsible for the product decisions and for reviewing the evidence.
 
 Next: [OpenAI Codex: build an evaluation scorecard CLI](../codex/README.md) · [All masterclasses](../README.md) · [GitHub for PMs](https://maven.com/p/6c6292/git-hub-for-p-ms).
+
+## License
+
+Copyright (c) 2026 Dr. Marily Nika and AI Product Academy.
+
+This masterclass, including its starter code and prompts, is provided under the [AI Product Academy Toolkit Community License](../../LICENSE). You may use and adapt the materials for personal, academic, internal, and commercial projects, subject to the license's attribution and redistribution conditions. Paid courses, private training materials, videos, and recordings outside this repository are not included.
