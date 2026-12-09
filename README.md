@@ -14,18 +14,19 @@ Use this toolkit to move from *Can the model do it?* to *Should we ship it, and 
 
 - **Frameworks:** practical templates and review kits for humans.
 - **[Skills](skills/):** reusable instructions for compatible AI agents, including Claude Code and Codex.
-- **[Masterclasses](masterclasses/README.md):** eight free hands-on written lessons with exercises and prompts.
+- **[Masterclasses](masterclasses/README.md):** nine free hands-on written lessons with exercises and prompts.
 - **[Agent Lab](agents/README.md):** eight runnable AI assistants and the existing Builder Team walkthrough.
 
 ## Free masterclasses
 
-[Explore all eight masterclasses and learning paths →](masterclasses/README.md)
+[Explore all nine masterclasses and learning paths →](masterclasses/README.md)
 
 - [AI Evals](masterclasses/ai-evals/README.md) — Dataset, rubric and scorecard
 - [AI Agents](masterclasses/ai-agents/README.md) — Multi-agent team workflow
 - [Agent Skills](masterclasses/agent-skills/README.md) — Installable skill
 - [Claude Code](masterclasses/claude-code/README.md) — Tested feedback tagger
 - [OpenAI Codex](masterclasses/codex/README.md) — Evaluation scorecard CLI
+- [Codex for PMs 101](masterclasses/codex-for-pms/README.md) — From product requirements to a tested feature
 - [AI Feature Launch](masterclasses/ai-feature-launch/README.md) — Go/no-go decision
 - [MCP](masterclasses/mcp/README.md) — Read-only tool connection
 - [AI Product Prototyping](masterclasses/ai-product-prototyping/README.md) — Testable prototype
