@@ -1,6 +1,6 @@
 # AI Product Academy Masterclasses
 
-**Learn by building.** Eight free written, self-paced masterclasses by [Dr. Marily Nika](../ABOUT.md). Each includes a hands-on lesson, fictional case study, copyable prompt, starter artifact, deliverable and self-check.
+**Learn by building.** Nine free written, self-paced masterclasses by [Dr. Marily Nika](../ABOUT.md). Each includes a hands-on lesson, fictional case study, copyable prompt, starter artifact, deliverable and self-check.
 
 | Masterclass | Time | Build |
 |---|---|---|
@@ -9,6 +9,7 @@
 | [Agent Skills](agent-skills/README.md) | 45 min | Installable skill |
 | [Claude Code](claude-code/README.md) | 60 min | Tested feedback tagger |
 | [OpenAI Codex](codex/README.md) | 60 min | Evaluation scorecard CLI |
+| [Codex for PMs 101](codex-for-pms/README.md) | 45 min | From requirements to a tested feature |
 | [AI Feature Launch](ai-feature-launch/README.md) | 55 min | Go/no-go decision |
 | [MCP](mcp/README.md) | 50 min | Read-only tool connection |
 | [AI Product Prototyping](ai-product-prototyping/README.md) | 60 min | Testable prototype |
