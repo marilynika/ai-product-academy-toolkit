@@ -33,7 +33,9 @@ An explicit user-approved semantic AI analysis could be a future extension; this
 
 Do not add private History.json files, screenshots with personal history, account URLs or generated private reports to a public repository. All examples in this tool are fictional.
 
-Distributed under the toolkit's community license. Credit Dr. Marily Nika / AI Product Academy.
+## License
+
+Breadcrumbs is distributed under the [AI Product Academy Toolkit Community License](LICENSE), the same license that governs the Toolkit. You may use, modify and incorporate it into personal, academic, internal or commercial projects, subject to the license terms. Credit Dr. Marily Nika / AI Product Academy. This is a custom source-available license, not an OSI-approved open-source license.
 
 ## Development check
 
