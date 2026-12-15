@@ -6,7 +6,13 @@ By **[Dr. Marily Nika](ABOUT.md)** — AI product leader, builder, educator and 
 
 Use this toolkit to move from *Can the model do it?* to *Should we ship it, and how will we know?*
 
-## New: Professional Identity Eval
+## New: Breadcrumbs
+
+**[Breadcrumbs — personal intelligence from your browser history](tools/breadcrumbs/README.md)** — download the standalone HTML dashboard, import a Chrome History JSON export, and rediscover dormant opportunities, emerging interests, hidden connections and research journeys. Local-first; no API key or uploads. Includes a fictional demo.
+
+[Download the HTML tool](tools/breadcrumbs/index.html) · [How to use it](tools/breadcrumbs/README.md)
+
+## Professional Identity Eval
 
 **[Generate your next professional bio →](skills/professional-identity-eval/README.md)** — a free, no-code AI bio builder for anyone between jobs or starting a new chapter. Generate LinkedIn headlines, X bios, and a shareable evaluation scorecard without relying on an employer's name.
 
