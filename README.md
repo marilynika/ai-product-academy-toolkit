@@ -6,6 +6,10 @@ By **[Dr. Marily Nika](ABOUT.md)** — AI product leader, builder, educator and 
 
 Use this toolkit to move from *Can the model do it?* to *Should we ship it, and how will we know?*
 
+## New: Second Pass — AI research review
+
+**[Second Pass](tools/second-pass/README.md)** revisits published papers and PhD theses with a structured AI reviewer, page-linked quote checks and a replication checklist. Run locally with your own OpenAI API key, or generate a no-key review packet for ChatGPT or Claude. Research screening, not independent scientific verification.
+
 ## New: Breadcrumbs
 
 **[Breadcrumbs — personal intelligence from your browser history](tools/breadcrumbs/README.md)** — download the standalone HTML dashboard, import a Chrome History JSON export, and rediscover dormant opportunities, emerging interests, hidden connections and research journeys. Local-first; no API key or uploads. Includes a fictional demo.
