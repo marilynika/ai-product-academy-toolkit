@@ -1,0 +1,63 @@
+AI PRODUCT ACADEMY TOOLKIT COMMUNITY LICENSE
+Version 1.0 — December 1, 2026
+
+Copyright (c) 2026 Dr. Marily Nika and AI Product Academy.
+All rights reserved except for permissions expressly granted below.
+
+1. Scope
+This license applies to the original frameworks, templates, written masterclasses,
+example files, prompts, and agent/skill instructions published in this repository
+(the "Materials"), unless a file or directory specifies a different license.
+Third-party materials remain governed by their own terms. No license is granted
+for paid courses, private training materials, videos, recordings, or other content
+not published in this repository.
+
+2. Permission to use and build
+You may copy, download, use, modify, adapt, and incorporate the Materials into
+personal, academic, internal, or commercial projects, including products or
+services you charge for. You may share modified versions of the Materials,
+subject to the conditions below.
+
+3. Conditions
+a. Attribution. When distributing, publishing, or incorporating a substantial
+portion of the Materials in a public-facing project, retain the copyright
+notice and include this credit in documentation or another reasonably visible
+place: "Based on resources by Dr. Marily Nika / AI Product Academy —
+https://github.com/marilynika/ai-product-academy-toolkit".
+You do not need to include attribution in every product screen, generated
+output, or private internal document.
+b. No raw-content mirrors. You may not republish the Materials, in whole or
+in substantial part, as a competing standalone repository, downloadable
+resource library, dataset, training corpus, or bulk content archive.
+This does not prohibit modified examples, excerpts, or distributing files
+reasonably necessary for an application that uses the Materials.
+c. No implied endorsement. You may not suggest that Dr. Marily Nika or
+AI Product Academy sponsors, certifies, approves, partners with, or endorses
+you or your product without prior written permission.
+d. No impersonation. You may not use the Materials to impersonate Dr. Marily
+Nika or any other person, or clone a person's identity, likeness, or voice
+without that person's explicit permission.
+e. Branding. This license does not grant rights to AI Product Academy names,
+logos, trademarks, or branding, other than reasonable factual attribution.
+f. Notices. In substantial redistributed adaptations, preserve this license
+notice and identify that your version has been modified.
+
+4. Ownership
+You own your original contributions and resulting products, subject to
+underlying rights in any Materials used. No transfer of ownership is implied.
+
+5. No warranty or liability
+THE MATERIALS ARE PROVIDED "AS IS", WITHOUT WARRANTIES OF ANY KIND,
+EXPRESS OR IMPLIED, INCLUDING MERCHANTABILITY, FITNESS FOR A PARTICULAR
+PURPOSE AND NON-INFRINGEMENT. TO THE MAXIMUM EXTENT PERMITTED BY LAW,
+THE COPYRIGHT HOLDERS ARE NOT LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY ARISING FROM USE OF THE MATERIALS.
+
+6. Termination
+Your permissions under this license terminate if you violate its conditions.
+They are reinstated when the violation is cured within 30 days after you
+become aware of it, provided this is your first violation.
+
+This is a custom, source-available content license, not an OSI-approved
+open-source software license. Where this repository contains executable code,
+this license applies to that code too unless a different license is stated.
