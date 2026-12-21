@@ -1,4 +1,4 @@
-# AI Product Academy Masterclasses
+# AI Product Academy Bootcamp — Masterclasses
 
 **Learn by building.** Nine free written, self-paced masterclasses by [Dr. Marily Nika](../ABOUT.md). Each includes a hands-on lesson, fictional case study, copyable prompt, starter artifact, deliverable and self-check.
 
@@ -23,4 +23,4 @@ Read the lessons here or download the repository as a ZIP. No GitHub account is 
 
 For instructor-led training and community, visit [AI Product Academy](https://aiproductacademy.com).
 
-[Back to toolkit](../README.md)
+[Back to AI Product Academy Bootcamp](../README.md)
