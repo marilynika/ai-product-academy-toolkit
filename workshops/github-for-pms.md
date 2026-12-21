@@ -4,10 +4,10 @@ A five-minute browser-only exercise from [AI Product Academy](https://aiproducta
 
 ## Your mission: say hello to GitHub 👋
 
-Create your first introduction in your own fork of the toolkit. Learn how to star, fork, create a file, preview Markdown and commit.
+Create your first introduction in your own fork of the Bootcamp repository. Learn how to star, fork, create a file, preview Markdown and commit.
 
-1. Open the [AI Product Academy Toolkit](https://github.com/marilynika/ai-product-academy-toolkit) and sign in to GitHub.
-2. Click **Star** if you'd like to bookmark the toolkit.
+1. Open the [AI Product Academy Bootcamp](https://github.com/marilynika/ai-product-academy-toolkit) and sign in to GitHub.
+2. Click **Star** if you'd like to bookmark the Bootcamp resources.
 3. Click **Fork**, select your personal account as Owner and click **Create fork**.
 4. Return to **your own fork's main repository page** by clicking its repository name at the top, then the **Code** tab. Verify that the owner is your GitHub username. Above the list of files, click **Add file → Create new file** (on smaller screens, look for the **+** button). If you still cannot find it, append `/new/main` to your fork's main repository URL, for example `https://github.com/YOUR-USERNAME/ai-product-academy-toolkit/new/main` (replace YOUR-USERNAME with your actual username).
 5. Enter `about-me/README.md` as the filename. This creates a folder with your introduction without replacing the original README.
@@ -71,6 +71,6 @@ Congratulations — you've made your first workshop commit! Your fork is public,
 
 © 2026 Dr. Marily Nika / AI Product Academy. Build with these resources — including products you charge for. You may fork, adapt and use them in personal, academic, internal or commercial projects, subject to the [AI Product Academy Toolkit Community License](../LICENSE).
 
-When sharing substantial adaptations publicly, retain the copyright notice, identify your changes, and credit **Dr. Marily Nika / AI Product Academy** with a link to the [original toolkit](https://github.com/marilynika/ai-product-academy-toolkit). Do not republish the raw materials as a competing library or dataset, imply endorsement or certification, or impersonate anyone. Paid courses and private training materials are not included.
+When sharing substantial adaptations publicly, retain the copyright notice, identify your changes, and credit **Dr. Marily Nika / AI Product Academy** with a link to the [original Bootcamp repository](https://github.com/marilynika/ai-product-academy-toolkit). Do not republish the raw materials as a competing library or dataset, imply endorsement or certification, or impersonate anyone. Paid courses and private training materials are not included.
 
 This is a custom community license, not an OSI-approved open-source license. [Read the full terms](../LICENSE).
