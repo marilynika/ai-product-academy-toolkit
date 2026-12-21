@@ -26,3 +26,7 @@ Read the lessons here or download the repository as a ZIP. No GitHub account is 
 For instructor-led training and community, visit [AI Product Academy](https://aiproductacademy.com).
 
 [Back to the Bootcamp resources](../README.md)
+
+---
+
+> **Go beyond this resource:** Join the [AI Product Management Bootcamp & Certification by AI Product Academy](https://maven.com/marily-nika/ai-pm-bootcamp) with Dr. Marily Nika to learn how to build, evaluate, and ship AI products through live instruction and hands-on projects. Connect with fellow AI builders in the [AI Product Academy community on Skool](https://www.skool.com/aiproductacademy).

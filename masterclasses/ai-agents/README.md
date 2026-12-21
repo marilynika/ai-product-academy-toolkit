@@ -48,3 +48,7 @@ Four role artifacts, handoff contract and single-agent comparison.
 [AI Builder Team](../../agents/ai-builder-team/README.md)
 
 [All masterclasses](../README.md)
+
+---
+
+> **Go beyond this resource:** Join the [AI Product Management Bootcamp & Certification by AI Product Academy](https://maven.com/marily-nika/ai-pm-bootcamp) with Dr. Marily Nika to learn how to build, evaluate, and ship AI products through live instruction and hands-on projects. Connect with fellow AI builders in the [AI Product Academy community on Skool](https://www.skool.com/aiproductacademy).

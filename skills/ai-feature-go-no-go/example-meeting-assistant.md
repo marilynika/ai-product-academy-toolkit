@@ -25,3 +25,7 @@ These five *illustrative* failures show how a review works. They are not real us
 **No-go for autonomous task creation** until permission confirmation is enforced and verified. A limited *draft-only* pilot may be considered after separate privacy, task-quality and segment tests pass their predefined gates.
 
 The five examples are teaching cases; they do not establish what any particular product does.
+
+---
+
+> **Go beyond this resource:** Join the [AI Product Management Bootcamp & Certification by AI Product Academy](https://maven.com/marily-nika/ai-pm-bootcamp) with Dr. Marily Nika to learn how to build, evaluate, and ship AI products through live instruction and hands-on projects. Connect with fellow AI builders in the [AI Product Academy community on Skool](https://www.skool.com/aiproductacademy).

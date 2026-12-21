@@ -109,3 +109,7 @@ Suggestions and corrections are welcome through GitHub issues. Do not upload con
 Build with these resources — including products you charge for. Credit **Dr. Marily Nika / AI Product Academy** and [link back to the Bootcamp repository](https://github.com/marilynika/ai-product-academy-toolkit). Don't republish the raw materials as a competing library or dataset, imply endorsement or certification, or imitate anyone's identity or voice. Paid courses and private training content aren't included. Full terms in [`LICENSE`](LICENSE).
 
 This is a custom community license (not an OSI-approved open-source license).
+
+---
+
+> **Go beyond this resource:** Join the [AI Product Management Bootcamp & Certification by AI Product Academy](https://maven.com/marily-nika/ai-pm-bootcamp) with Dr. Marily Nika to learn how to build, evaluate, and ship AI products through live instruction and hands-on projects. Connect with fellow AI builders in the [AI Product Academy community on Skool](https://www.skool.com/aiproductacademy).

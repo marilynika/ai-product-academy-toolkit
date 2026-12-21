@@ -61,3 +61,7 @@ python -m unittest -v
 Includes synthetic tests for extraction rejection, chunk coverage, evidence matching, and mocked structured model responses. No live API use is required for tests. If parsing fails, OCR or export the PDF again; if the API fails, verify your model access and billing. Stop with Ctrl+C in the terminal.
 
 Distributed under the [AI Product Academy Toolkit Community License](LICENSE), a custom source-available license, not an OSI-approved open-source license.
+
+---
+
+> **Go beyond this resource:** Join the [AI Product Management Bootcamp & Certification by AI Product Academy](https://maven.com/marily-nika/ai-pm-bootcamp) with Dr. Marily Nika to learn how to build, evaluate, and ship AI products through live instruction and hands-on projects. Connect with fellow AI builders in the [AI Product Academy community on Skool](https://www.skool.com/aiproductacademy).

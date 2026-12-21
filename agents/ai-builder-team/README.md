@@ -61,3 +61,7 @@ Keep personal and company context in your approved private workspace. A public f
 - [GitHub: download repository files](https://docs.github.com/en/repositories/working-with-files/using-files/downloading-files-from-github)
 
 Copyright © 2026 Dr. Marily Nika / AI Product Academy. License to be chosen before public reuse or redistribution; check repository terms before republishing.
+
+---
+
+> **Go beyond this resource:** Join the [AI Product Management Bootcamp & Certification by AI Product Academy](https://maven.com/marily-nika/ai-pm-bootcamp) with Dr. Marily Nika to learn how to build, evaluate, and ship AI products through live instruction and hands-on projects. Connect with fellow AI builders in the [AI Product Academy community on Skool](https://www.skool.com/aiproductacademy).

@@ -82,3 +82,7 @@ Start the relevant agent in your project and ask: "Use the ai-feature-go-no-go s
 Use the fictional example in the [review kit](example-meeting-assistant.md). With only diagnostic cases and no representative evidence, the expected outcome is insufficient evidence or no-go if a blocker is established; never an unconditional go.
 
 Do not upload confidential data. The skill provides a recommendation, not launch authorization. See repository reuse terms.
+
+---
+
+> **Go beyond this resource:** Join the [AI Product Management Bootcamp & Certification by AI Product Academy](https://maven.com/marily-nika/ai-pm-bootcamp) with Dr. Marily Nika to learn how to build, evaluate, and ship AI products through live instruction and hands-on projects. Connect with fellow AI builders in the [AI Product Academy community on Skool](https://www.skool.com/aiproductacademy).

@@ -84,3 +84,7 @@ No scripts, API keys or additional dependencies are needed for the copy-and-past
 If you share your scorecard, redact anything private. Feel free to use **#ProfessionalIdentityEval** and link back to this resource so others can try it.
 
 Free to read and use for personal bio writing. This is a writing and reflection tool, not an employment assessment, a guarantee of hiring, or a measure of your professional worth.
+
+---
+
+> **Go beyond this resource:** Join the [AI Product Management Bootcamp & Certification by AI Product Academy](https://maven.com/marily-nika/ai-pm-bootcamp) with Dr. Marily Nika to learn how to build, evaluate, and ship AI products through live instruction and hands-on projects. Connect with fellow AI builders in the [AI Product Academy community on Skool](https://www.skool.com/aiproductacademy).

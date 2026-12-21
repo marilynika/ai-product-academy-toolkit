@@ -76,3 +76,7 @@ Congratulations — you've made your first workshop commit! Your fork is public,
 When sharing substantial adaptations publicly, retain the copyright notice, identify your changes, and credit **Dr. Marily Nika / AI Product Academy** with a link to the [original Bootcamp repository](https://github.com/marilynika/ai-product-academy-toolkit). Do not republish the raw materials as a competing library or dataset, imply endorsement or certification, or impersonate anyone. Paid courses and private training materials are not included.
 
 This is a custom community license, not an OSI-approved open-source license. [Read the full terms](../LICENSE).
+
+---
+
+> **Go beyond this resource:** Join the [AI Product Management Bootcamp & Certification by AI Product Academy](https://maven.com/marily-nika/ai-pm-bootcamp) with Dr. Marily Nika to learn how to build, evaluate, and ship AI products through live instruction and hands-on projects. Connect with fellow AI builders in the [AI Product Academy community on Skool](https://www.skool.com/aiproductacademy).
