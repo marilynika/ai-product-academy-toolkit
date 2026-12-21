@@ -1,5 +1,8 @@
 # 55-minute AI Feature Go/No-Go Review
 
+> **Go beyond this resource:** Join the [AI Product Management Bootcamp & Certification by AI Product Academy](https://maven.com/marily-nika/ai-pm-bootcamp) with Dr. Marily Nika to learn how to build, evaluate, and ship AI products through live instruction and hands-on projects. Connect with fellow AI builders in the [AI Product Academy community on Skool](https://www.skool.com/aiproductacademy).
+
+
 **Feature / version:** [ ] · **Date:** [ ] · **Decision owner:** [ ] · **Attendees:** [ ]
 
 **Purpose:** This is not a pitch to launch. Demonstrate: **(1)** real user value, **(2)** reliable handling of realistic variation, and **(3)** appropriate behavior when the model or workflow is uncertain or wrong.
@@ -36,7 +39,3 @@
 **Sign-off and next review date:** [ ]
 
 > Twenty severe, diverse failures are useful qualitative evidence, not a statistically valid estimate of prevalence. A missing failure collection means *insufficient review evidence*, not proof that the feature is unsafe.
-
----
-
-> **Go beyond:** Join the [AI Product Management Bootcamp & Certification by AI Product Academy](https://maven.com/marily-nika/ai-pm-bootcamp) with Dr. Marily Nika to learn how to build, evaluate, and ship AI products through live instruction and hands-on projects. Connect with fellow AI builders in the [AI Product Academy community on Skool](https://www.skool.com/aiproductacademy).

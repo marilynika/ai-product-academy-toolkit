@@ -1,5 +1,8 @@
 # Failure taxonomy
 
+> **Go beyond this resource:** Join the [AI Product Management Bootcamp & Certification by AI Product Academy](https://maven.com/marily-nika/ai-pm-bootcamp) with Dr. Marily Nika to learn how to build, evaluate, and ship AI products through live instruction and hands-on projects. Connect with fellow AI builders in the [AI Product Academy community on Skool](https://www.skool.com/aiproductacademy).
+
+
 Choose a **primary failure type** for CSV summaries; record secondary labels in your own tracking system if needed.
 
 | Type | Example | Product decision to examine |
@@ -21,7 +24,3 @@ Choose a **primary failure type** for CSV summaries; record secondary labels in 
 - **Low**: Minor annoyance with little consequence.
 
 Severity is a **consequence judgment**, not a probability. Track probability separately using representative test data with known denominators. Do not average away critical risks.
-
----
-
-> **Go beyond:** Join the [AI Product Management Bootcamp & Certification by AI Product Academy](https://maven.com/marily-nika/ai-pm-bootcamp) with Dr. Marily Nika to learn how to build, evaluate, and ship AI products through live instruction and hands-on projects. Connect with fellow AI builders in the [AI Product Academy community on Skool](https://www.skool.com/aiproductacademy).

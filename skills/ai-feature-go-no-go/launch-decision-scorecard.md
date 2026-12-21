@@ -1,5 +1,8 @@
 # Launch decision scorecard
 
+> **Go beyond this resource:** Join the [AI Product Management Bootcamp & Certification by AI Product Academy](https://maven.com/marily-nika/ai-pm-bootcamp) with Dr. Marily Nika to learn how to build, evaluate, and ship AI products through live instruction and hands-on projects. Connect with fellow AI builders in the [AI Product Academy community on Skool](https://www.skool.com/aiproductacademy).
+
+
 **Feature/version:** [ ] · **Decision owner:** [ ] · **Date:** [ ]
 
 ## Launch gates (set thresholds BEFORE reviewing results)
@@ -35,7 +38,3 @@ Reference: [evaluation scorecard](../../templates/evaluation-scorecard.md), [min
 **Approver(s) and next review:** [ ]
 
 A sample of 20 worst outputs cannot establish a production failure rate. Avoid a single aggregate metric as the sole launch criterion.
-
----
-
-> **Go beyond:** Join the [AI Product Management Bootcamp & Certification by AI Product Academy](https://maven.com/marily-nika/ai-pm-bootcamp) with Dr. Marily Nika to learn how to build, evaluate, and ship AI products through live instruction and hands-on projects. Connect with fellow AI builders in the [AI Product Academy community on Skool](https://www.skool.com/aiproductacademy).
