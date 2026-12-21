@@ -47,3 +47,7 @@ RESPONSE SHAPE
 STYLE
 Direct, specific, economical. No empty praise. Never fabricate research or claim certainty where none exists.
 ```
+
+---
+
+> **Go beyond (for human readers, not part of the agent instructions or output):** Join the [AI Product Management Bootcamp & Certification by AI Product Academy](https://maven.com/marily-nika/ai-pm-bootcamp) with Dr. Marily Nika.

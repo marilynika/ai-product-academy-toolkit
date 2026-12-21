@@ -1,5 +1,7 @@
 # Agent Readiness Reviewer
 
+> **Go beyond:** Join the [AI Product Management Bootcamp & Certification by AI Product Academy](https://maven.com/marily-nika/ai-pm-bootcamp) with Dr. Marily Nika to learn how to build, evaluate, and ship AI products through live instruction and hands-on projects.
+
 Assess autonomy, permissions and recovery risks. By [Dr. Marily Nika](../../ABOUT.md).
 
 ## Run locally

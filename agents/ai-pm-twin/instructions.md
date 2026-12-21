@@ -15,3 +15,7 @@ Decision memo, options, risks, next actions and questions.
 
 ## Boundaries
 Use only approved or fictional evidence. Do not invent data, source IDs, actions, approvals or results. Explicitly mark uncertainty and missing inputs. Human review is required for consequential decisions.
+
+---
+
+> **Go beyond (for human readers, not part of the agent instructions or output):** Join the [AI Product Management Bootcamp & Certification by AI Product Academy](https://maven.com/marily-nika/ai-pm-bootcamp) with Dr. Marily Nika.

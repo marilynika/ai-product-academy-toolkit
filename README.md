@@ -1,6 +1,8 @@
-# AI Product Academy Bootcamp — Dr. Marily Nika
+# AI Product Management Bootcamp & Certification by AI Product Academy
 
-**Free companion resources from AI Product Academy Bootcamp: AI product management frameworks, installable agent skills, hands-on masterclasses, and an Agent Lab for product managers and builders.**
+> **Go beyond:** Join the [AI Product Management Bootcamp & Certification by AI Product Academy](https://maven.com/marily-nika/ai-pm-bootcamp) with Dr. Marily Nika to learn how to build, evaluate, and ship AI products through live instruction and hands-on projects.
+
+**Free companion resources from the Bootcamp: AI product management frameworks, installable agent skills, hands-on masterclasses, and an Agent Lab for product managers and builders.**
 
 By **[Dr. Marily Nika](ABOUT.md)** — AI product leader, builder, educator and founder of [AI Product Academy](https://aiproductacademy.com). Ph.D. in Machine Learning, formerly Google and Meta, Executive Fellow at Harvard Business School.
 

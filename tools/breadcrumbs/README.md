@@ -1,5 +1,7 @@
 # Breadcrumbs
 
+> **Go beyond:** Join the [AI Product Management Bootcamp & Certification by AI Product Academy](https://maven.com/marily-nika/ai-pm-bootcamp) with Dr. Marily Nika to learn how to build, evaluate, and ship AI products through live instruction and hands-on projects.
+
 **Turn your browser history into personal intelligence.** Rediscover dormant opportunities, emerging interests, related research trails and behavioral patterns.
 
 A standalone, offline-first HTML tool by Dr. Marily Nika / AI Product Academy.

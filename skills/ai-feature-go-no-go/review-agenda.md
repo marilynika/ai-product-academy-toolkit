@@ -36,3 +36,7 @@
 **Sign-off and next review date:** [ ]
 
 > Twenty severe, diverse failures are useful qualitative evidence, not a statistically valid estimate of prevalence. A missing failure collection means *insufficient review evidence*, not proof that the feature is unsafe.
+
+---
+
+> **Go beyond:** Join the [AI Product Management Bootcamp & Certification by AI Product Academy](https://maven.com/marily-nika/ai-pm-bootcamp) with Dr. Marily Nika to learn how to build, evaluate, and ship AI products through live instruction and hands-on projects.

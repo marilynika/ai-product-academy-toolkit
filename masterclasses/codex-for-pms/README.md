@@ -1,5 +1,7 @@
 # Codex for PMs 101: You're still PMing
 
+> **Go beyond:** Join the [AI Product Management Bootcamp & Certification by AI Product Academy](https://maven.com/marily-nika/ai-pm-bootcamp) with Dr. Marily Nika to learn how to build, evaluate, and ship AI products through live instruction and hands-on projects.
+
 By [Dr. Marily Nika](../../ABOUT.md) · [AI Product Academy](https://aiproductacademy.com)
 
 A hands-on masterclass for product managers. No coding experience required.

@@ -60,3 +60,7 @@ Have the relevant builder roles address fixable issues once. Ask the Evals Agent
 Return the revised recommendation, unresolved evidence needs and the next decision for the user. Do not replace the evaluation with a general statement that everything looks good.
 For a short follow-up, evaluate only the changed claims; for a substantive new recommendation, include the full scorecard.
 ```
+
+---
+
+> **Go beyond (for human readers, not part of the agent instructions or output):** Join the [AI Product Management Bootcamp & Certification by AI Product Academy](https://maven.com/marily-nika/ai-pm-bootcamp) with Dr. Marily Nika.

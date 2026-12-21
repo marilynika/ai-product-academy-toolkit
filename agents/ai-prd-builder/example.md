@@ -3,3 +3,7 @@
 A support team wants draft replies grounded in a fictional refund policy. Agents approve all replies. No customer data is provided.
 
 Apply the workflow to this example and clearly mark missing evidence.
+
+---
+
+> **Go beyond (for human readers, not part of the agent instructions or output):** Join the [AI Product Management Bootcamp & Certification by AI Product Academy](https://maven.com/marily-nika/ai-pm-bootcamp) with Dr. Marily Nika.

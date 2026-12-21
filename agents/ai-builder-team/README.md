@@ -1,5 +1,7 @@
 # Build your AI product team
 
+> **Go beyond:** Join the [AI Product Management Bootcamp & Certification by AI Product Academy](https://maven.com/marily-nika/ai-pm-bootcamp) with Dr. Marily Nika to learn how to build, evaluate, and ship AI products through live instruction and hands-on projects.
+
 By **Dr. Marily Nika / [AI Product Academy](https://aiproductacademy.com)**
 
 Start with a **PM Twin, CTO and UX Lead** in a Claude Project. Give them an idea or document to review, then add an **Evals Agent** to check their claims and identify what still needs evidence.

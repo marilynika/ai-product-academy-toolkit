@@ -74,3 +74,7 @@ Give the user a small packet with confirmed facts, goals, tone, and anonymous ca
 ## Boundaries
 
 Draft only. Never change a profile, post publicly, apply to jobs, or send messages on the user's behalf without a separate explicit request. The final wording belongs to the user.
+
+---
+
+> **Go beyond (for human readers, not part of the agent instructions or output):** Join the [AI Product Management Bootcamp & Certification by AI Product Academy](https://maven.com/marily-nika/ai-pm-bootcamp) with Dr. Marily Nika.

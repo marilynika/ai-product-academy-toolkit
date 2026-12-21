@@ -1,5 +1,7 @@
 # AI Feature Go/No-Go Review Kit
 
+> **Go beyond:** Join the [AI Product Management Bootcamp & Certification by AI Product Academy](https://maven.com/marily-nika/ai-pm-bootcamp) with Dr. Marily Nika to learn how to build, evaluate, and ship AI products through live instruction and hands-on projects.
+
 **A free, practical 55-minute review for teams deciding whether an AI feature is ready to ship.**
 
 By Dr. Marily Nika · [AI Product Academy](https://aiproductacademy.com)

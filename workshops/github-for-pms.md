@@ -1,12 +1,14 @@
 # GitHub for PMs — live workshop
 
+> **Go beyond:** Join the [AI Product Management Bootcamp & Certification by AI Product Academy](https://maven.com/marily-nika/ai-pm-bootcamp) with Dr. Marily Nika to learn how to build, evaluate, and ship AI products through live instruction and hands-on projects.
+
 A five-minute browser-only exercise from [AI Product Academy](https://aiproductacademy.com). No terminal, coding experience or API keys required.
 
 ## Your mission: say hello to GitHub 👋
 
 Create your first introduction in your own fork of the Bootcamp repository. Learn how to star, fork, create a file, preview Markdown and commit.
 
-1. Open the [AI Product Academy Bootcamp](https://github.com/marilynika/ai-product-academy-toolkit) and sign in to GitHub.
+1. Open the [AI Product Management Bootcamp & Certification by AI Product Academy](https://github.com/marilynika/ai-product-academy-toolkit) and sign in to GitHub.
 2. Click **Star** if you'd like to bookmark the Bootcamp resources.
 3. Click **Fork**, select your personal account as Owner and click **Create fork**.
 4. Return to **your own fork's main repository page** by clicking its repository name at the top, then the **Code** tab. Verify that the owner is your GitHub username. Above the list of files, click **Add file → Create new file** (on smaller screens, look for the **+** button). If you still cannot find it, append `/new/main` to your fork's main repository URL, for example `https://github.com/YOUR-USERNAME/ai-product-academy-toolkit/new/main` (replace YOUR-USERNAME with your actual username).

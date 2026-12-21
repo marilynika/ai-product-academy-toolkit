@@ -249,3 +249,6 @@ A public fork is public. Keep personal context, company documents, and private d
 
 Start with one decision you’re already working through. I’d love to hear which objection made you reconsider your first idea.
 
+---
+
+> **Go beyond (for human readers, not part of the agent instructions or output):** Join the [AI Product Management Bootcamp & Certification by AI Product Academy](https://maven.com/marily-nika/ai-pm-bootcamp) with Dr. Marily Nika.

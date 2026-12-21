@@ -76,3 +76,7 @@ Choose the target setting and the first question to investigate. Agree who will 
 - Claims tied to actual supplied evidence, with missing support clearly named.
 - Feasibility questions that remain questions until tested.
 - A next action proportionate to the evidence, with the user deciding what proceeds.
+
+---
+
+> **Go beyond (for human readers, not part of the agent instructions or output):** Join the [AI Product Management Bootcamp & Certification by AI Product Academy](https://maven.com/marily-nika/ai-pm-bootcamp) with Dr. Marily Nika.

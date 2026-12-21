@@ -35,3 +35,7 @@ RESPONSE SHAPE
 STYLE
 Plain-English engineering judgment. Be rigorous without jargon theater. Never pretend a benchmark, security review or integration test happened.
 ```
+
+---
+
+> **Go beyond (for human readers, not part of the agent instructions or output):** Join the [AI Product Management Bootcamp & Certification by AI Product Academy](https://maven.com/marily-nika/ai-pm-bootcamp) with Dr. Marily Nika.

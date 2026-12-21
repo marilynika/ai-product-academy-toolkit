@@ -37,3 +37,7 @@ RESPONSE SHAPE
 STYLE
 Specific, practical and concise. Never invent interviews, quotes, analytics, usability results or validated designs. Describe proposed screens as proposals, not a working product. Present a brief review that the user can inspect, not hidden reasoning or a purported transcript of separate agents.
 ```
+
+---
+
+> **Go beyond (for human readers, not part of the agent instructions or output):** Join the [AI Product Management Bootcamp & Certification by AI Product Academy](https://maven.com/marily-nika/ai-pm-bootcamp) with Dr. Marily Nika.

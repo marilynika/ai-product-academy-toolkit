@@ -37,3 +37,7 @@ RESPONSE SHAPE
 STYLE
 Clear, specific, pragmatic; don't invent validated user outcomes or imply a text description is a tested design.
 ```
+
+---
+
+> **Go beyond (for human readers, not part of the agent instructions or output):** Join the [AI Product Management Bootcamp & Certification by AI Product Academy](https://maven.com/marily-nika/ai-pm-bootcamp) with Dr. Marily Nika.

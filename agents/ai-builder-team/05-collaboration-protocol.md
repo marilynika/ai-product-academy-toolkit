@@ -46,3 +46,7 @@ Summarize:
 
 When reviewing a supplied document, return a revised draft and a short change summary. Preserve the original facts and label suggested additions. A revised draft in chat does not mean the original file was edited.
 ```
+
+---
+
+> **Go beyond (for human readers, not part of the agent instructions or output):** Join the [AI Product Management Bootcamp & Certification by AI Product Academy](https://maven.com/marily-nika/ai-pm-bootcamp) with Dr. Marily Nika.

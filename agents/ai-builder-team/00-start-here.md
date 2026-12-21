@@ -75,3 +75,7 @@ If you have added the evaluator and replaced the instructions, include: "Finish 
 This chat setup produces role-based reviews. Separate agent execution and implementation are different workflows; installing these prompts does not build or ship software.
 
 Keep private customer or company material in an approved private workspace. Do not commit it to this public repository.
+
+---
+
+> **Go beyond (for human readers, not part of the agent instructions or output):** Join the [AI Product Management Bootcamp & Certification by AI Product Academy](https://maven.com/marily-nika/ai-pm-bootcamp) with Dr. Marily Nika.

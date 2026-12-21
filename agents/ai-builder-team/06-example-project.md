@@ -40,3 +40,7 @@ The Evals Agent should flag the assumed user need, untested integration estimate
 ```text
 For this fictional exercise, change two scenario assumptions: the integration estimate has doubled, and the proposed weekly digest does not fit the users' workflow. Have the affected roles revise the smallest useful scope. Then have the Evals Agent identify which assumptions still require real research.
 ```
+
+---
+
+> **Go beyond (for human readers, not part of the agent instructions or output):** Join the [AI Product Management Bootcamp & Certification by AI Product Academy](https://maven.com/marily-nika/ai-pm-bootcamp) with Dr. Marily Nika.

@@ -1,5 +1,7 @@
 # Portable Agent Skills
 
+> **Go beyond:** Join the [AI Product Management Bootcamp & Certification by AI Product Academy](https://maven.com/marily-nika/ai-pm-bootcamp) with Dr. Marily Nika to learn how to build, evaluate, and ship AI products through live instruction and hands-on projects.
+
 Ten portable skills for compatible coding agents, including a no-code career-transition bio builder. Copy the whole selected skill folder to `.claude/skills/` (Claude Code) or `.agents/skills/` (Codex) in your target project. Consult the platform documentation if discovery differs. The skills do not run by themselves.
 
 - [AI Launch Reviewer](ai-feature-go-no-go/SKILL.md)

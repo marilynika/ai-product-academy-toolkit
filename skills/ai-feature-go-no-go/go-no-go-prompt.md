@@ -40,3 +40,7 @@ Representative eval evidence (optional, do not fabricate):
 ```
 
 For independent review, involve human evaluators and domain/privacy/security reviewers. An LLM analyzing its own failures can miss problems.
+
+---
+
+> **Go beyond (for human readers, not part of the agent instructions or output):** Join the [AI Product Management Bootcamp & Certification by AI Product Academy](https://maven.com/marily-nika/ai-pm-bootcamp) with Dr. Marily Nika.

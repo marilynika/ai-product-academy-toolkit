@@ -1,4 +1,6 @@
-# AI Product Academy Bootcamp — Masterclasses
+# Bootcamp Masterclasses
+
+> **Go beyond:** Join the [AI Product Management Bootcamp & Certification by AI Product Academy](https://maven.com/marily-nika/ai-pm-bootcamp) with Dr. Marily Nika to learn how to build, evaluate, and ship AI products through live instruction and hands-on projects.
 
 **Learn by building.** Nine free written, self-paced masterclasses by [Dr. Marily Nika](../ABOUT.md). Each includes a hands-on lesson, fictional case study, copyable prompt, starter artifact, deliverable and self-check.
 
@@ -23,4 +25,4 @@ Read the lessons here or download the repository as a ZIP. No GitHub account is 
 
 For instructor-led training and community, visit [AI Product Academy](https://aiproductacademy.com).
 
-[Back to AI Product Academy Bootcamp](../README.md)
+[Back to the Bootcamp resources](../README.md)

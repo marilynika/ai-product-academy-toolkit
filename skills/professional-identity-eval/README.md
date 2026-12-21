@@ -1,5 +1,7 @@
 # Professional Identity Eval v0.1
 
+> **Go beyond:** Join the [AI Product Management Bootcamp & Certification by AI Product Academy](https://maven.com/marily-nika/ai-pm-bootcamp) with Dr. Marily Nika to learn how to build, evaluate, and ship AI products through live instruction and hands-on projects.
+
 **Your professional identity is more than your employer.**
 
 A free AI bio builder for anyone between jobs, affected by layoffs, changing careers, returning after a break, or starting something new.

@@ -1,5 +1,7 @@
 # Second Pass — AI research review
 
+> **Go beyond:** Join the [AI Product Management Bootcamp & Certification by AI Product Academy](https://maven.com/marily-nika/ai-pm-bootcamp) with Dr. Marily Nika to learn how to build, evaluate, and ship AI products through live instruction and hands-on projects.
+
 **What if peer review didn't end at publication?**
 
 A small, local-first research review tool by Dr. Marily Nika / AI Product Academy. Upload a text-based research paper or PhD thesis, select its pages and get a structured second look at the claims, methods and reproducibility. The tool checks whether each suggested quote actually appears on the cited PDF page and makes you a concrete replication checklist.

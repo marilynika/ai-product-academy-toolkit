@@ -103,3 +103,7 @@ Then suggest specific edits to the role instructions or collaboration
 protocol based on this session. Show the proposed edits separately so I
 can review them before updating my saved files and project instructions.
 ```
+
+---
+
+> **Go beyond (for human readers, not part of the agent instructions or output):** Join the [AI Product Management Bootcamp & Certification by AI Product Academy](https://maven.com/marily-nika/ai-pm-bootcamp) with Dr. Marily Nika.
