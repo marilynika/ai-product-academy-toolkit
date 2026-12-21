@@ -1,6 +1,6 @@
 # AI Product Academy Agent Lab
 
-> **Go beyond:** Join the [AI Product Management Bootcamp & Certification by AI Product Academy](https://maven.com/marily-nika/ai-pm-bootcamp) with Dr. Marily Nika to learn how to build, evaluate, and ship AI products through live instruction and hands-on projects.
+> **Go beyond:** Join the [AI Product Management Bootcamp & Certification by AI Product Academy](https://maven.com/marily-nika/ai-pm-bootcamp) with Dr. Marily Nika to learn how to build, evaluate, and ship AI products through live instruction and hands-on projects. Connect with fellow AI builders in the [AI Product Academy community on Skool](https://www.skool.com/aiproductacademy).
 
 Eight runnable, model-backed product management assistants with a shared Python CLI. These are focused single-workflow agents, not autonomous tool-using systems or hosted services. Each has its own instructions and fictional example. By [Dr. Marily Nika](../ABOUT.md).
 
