@@ -10,7 +10,7 @@ I'm also an Executive Fellow at Harvard Business School, an O’Reilly author, a
 
 I believe AI product managers should be builders. Understanding models and writing PRDs is not enough: we need to prototype, design evaluations, understand failure modes, and make evidence-backed product decisions.
 
-I started AI Product Academy in 2022 to make these capabilities accessible to product managers, leaders and aspiring AI builders. This repository brings together practical frameworks, installable agent skills and runnable AI applications as they are released, so that you can learn by doing.
+I started AI Product Academy in 2022 to make these capabilities accessible to product managers, leaders and aspiring AI builders. The AI Product Academy Bootcamp repository brings together practical frameworks, installable agent skills and runnable AI applications as they are released, so that you can learn by doing.
 
 ## What I'm building
 
