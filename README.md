@@ -1,10 +1,10 @@
-# AI Product Academy Toolkit — Dr. Marily Nika
+# AI Product Academy Bootcamp — Dr. Marily Nika
 
-**Free AI product management frameworks, installable agent skills, hands-on masterclasses, and a growing Agent Lab for product managers and builders.**
+**Free companion resources from AI Product Academy Bootcamp: AI product management frameworks, installable agent skills, hands-on masterclasses, and an Agent Lab for product managers and builders.**
 
 By **[Dr. Marily Nika](ABOUT.md)** — AI product leader, builder, educator and founder of [AI Product Academy](https://aiproductacademy.com). Ph.D. in Machine Learning, formerly Google and Meta, Executive Fellow at Harvard Business School.
 
-Use this toolkit to move from *Can the model do it?* to *Should we ship it, and how will we know?*
+Use these Bootcamp resources to move from *Can the model do it?* to *Should we ship it, and how will we know?*
 
 ## New: Second Pass — AI research review
 
@@ -59,7 +59,7 @@ Try the [fictional customer-feedback copilot example](examples/customer-feedback
 You don't need a GitHub account to read or download these resources.
 
 1. **Browse:** Click a link in the table above, then follow that resource's README.
-2. **Download the entire kit:** Click **Code → Download ZIP** on this repository, and unzip.
+2. **Download the Bootcamp resources:** Click **Code → Download ZIP** on this repository, and unzip.
 3. **Download one file:** Open it and choose **Raw** or the download icon.
 4. **For developers:** `git clone https://github.com/marilynika/ai-product-academy-toolkit.git`
 
@@ -97,13 +97,13 @@ Each assistant includes a local Python runner, dedicated instructions, fictional
 
 ## About the creator
 
-I'm Dr. Marily Nika, an AI product leader, builder, educator and founder of AI Product Academy. I created this toolkit to help product managers become hands-on AI builders. [Read more about my background and mission](ABOUT.md).
+I'm Dr. Marily Nika, an AI product leader, builder, educator and founder of AI Product Academy. I created these Bootcamp resources to help product managers become hands-on AI builders. [Read more about my background and mission](ABOUT.md).
 
 ## Contributions
 Suggestions and corrections are welcome through GitHub issues. Do not upload confidential, customer or employer-owned material.
 
 ## License
 
-Build with these resources — including products you charge for. Credit **Dr. Marily Nika / AI Product Academy** and [link back to this toolkit](https://github.com/marilynika/ai-product-academy-toolkit). Don't republish the raw materials as a competing library or dataset, imply endorsement or certification, or imitate anyone's identity or voice. Paid courses and private training content aren't included. Full terms in [`LICENSE`](LICENSE).
+Build with these resources — including products you charge for. Credit **Dr. Marily Nika / AI Product Academy** and [link back to the Bootcamp repository](https://github.com/marilynika/ai-product-academy-toolkit). Don't republish the raw materials as a competing library or dataset, imply endorsement or certification, or imitate anyone's identity or voice. Paid courses and private training content aren't included. Full terms in [`LICENSE`](LICENSE).
 
 This is a custom community license (not an OSI-approved open-source license).
